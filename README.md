@@ -32,10 +32,10 @@ Bu eğitim sonrasında: <br>
 ✔ Teknik mülakatlarda öne çıkmanızı sağlayacak derinlikte bilgi edinirsiniz.<br>
 ✔ C++ ve diğer sistem programlama alanlarına geçiş için sağlam bir temel oluşturursunuz.<br>
 ✔ Gerçek projelerde kullanılabilecek mühendislik yaklaşımı geliştirirsiniz.<br>
-✔ Yapay zekâ destekli yazılım geliştirme araçlarını daha bilinçli, etkin ve güvenli kullanabilecek teknik altyapıya sahip olursunuz.
-✔ Yapay zekâ tarafından üretilen kodları doğruluk, güvenlik, performans ve kod kalitesi açısından değerlendirebilirsiniz.
-✔ Yapay zekânın sunduğu çözümleri sorgulayabilecek, hatalı çözümleri tespit edebilecek ve gerektiğinde daha iyi alternatifler geliştirebilecek yetkinlik kazanırsınız.
-✔ Yapay zekâ çağında değişen yazılım geliştirici profilinin gerektirdiği mühendislik becerilerini geliştirirsiniz.
+✔ Yapay zekâ destekli yazılım geliştirme araçlarını daha bilinçli, etkin ve güvenli kullanabilecek teknik altyapıya sahip olursunuz.<br>
+✔ Yapay zekâ tarafından üretilen kodları doğruluk, güvenlik, performans ve kod kalitesi açısından değerlendirebilirsiniz.<br>
+✔ Yapay zekânın sunduğu çözümleri sorgulayabilecek, hatalı çözümleri tespit edebilecek ve gerektiğinde daha iyi alternatifler geliştirebilecek yetkinlik kazanırsınız.<br>
+✔ Yapay zekâ çağında değişen yazılım geliştirici profilinin gerektirdiği mühendislik becerilerini geliştirirsiniz.<br>
 
 **🧩 Eğitime İlişkin Bilgiler**
 
