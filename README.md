@@ -7,13 +7,13 @@ Yapay zekâdan ne ölçüde faydalanabileceğiniz, büyük ölçüde kendi tekni
 Bu eğitim, tam da bu yetkinliği kazanmanız için güçlü bir teknik temel oluşturmayı hedefliyor.
 
 
-🎯 Bu eğitim katılımcılara C programlama dilini öğretirken aynı zamanda katılımcılara bu dili profesyonel düzeyde kullanabilmeleri için gerekli olan sağlam bir teknik altyapıyı da kazandırmayı hedeflemektedir. Eğitim süreci yalnızca dilin sözdizimine odaklanmakla sınırlı değildir.<br>
-📌 C dilinin standart kütüphanesi tüm detaylarıyla ele alınıyor;<br>
+🎯 Bu eğitim katılımcılara C programlama dilini öğretirken aynı zamanda katılımcılara bu dili profesyonel düzeyde kullanabilmeleri için gerekli olan sağlam bir teknik altyapıyı da kazandırmayı amaçlıyor. Eğitim süreci yalnızca dilin sözdizimine odaklanmakla sınırlı değil.<br>
+📌 C dilinin standart kütüphanesi tüm detaylarıyla ele alınıyor.<br>
 📌 Veri yapıları, algoritmalar, kod kalitesi, birim testleri gibi yazılım mühendisliğinin temel taşları da kapsamlı biçimde işleniyor.<br>
 Katılımcıların hem C dilinde yetkinleşmesi hem de aynı zamanda sağlam, okunabilir ve sürdürülebilir yazılım geliştirme ilkeleriyle donanmaları hedefleniyor. <br>
-🧠 Kurs boyunca yazılacak yüzlerce C kodu, tüm bu bilgilerin uygulamaya dönüştürülmesini sağlayacaktır.<br>
+🧠 Kurs boyunca yazılacak yüzlerce C kodu, tüm bu bilgilerin uygulamaya dönüştürülmesini sağlayacak.<br>
 🤖 Eğitim boyunca yapay zekâ araçlarının C programlama alanında etkin ve bilinçli kullanımına yönelik uygulamalara da yer veriliyor. 
-Yapay zekâ tarafından üretilen kodların incelenmesi, hatalarının tespit edilmesi, C standardına uygunluğunun sorgulanması ve alternatif çözümlerin değerlendirilmesi yoluyla katılımcıların yapay zekâyı profesyonel bir yazılım geliştirme aracı olarak kullanma becerileri geliştiriliyor.
+🤖 Yapay zekâ tarafından üretilen kodların incelenmesi, hatalarının tespit edilmesi, C standardına uygunluğunun sorgulanması ve alternatif çözümlerin değerlendirilmesi yoluyla katılımcıların yapay zekâyı profesyonel bir yazılım geliştirme aracı olarak kullanma becerileri geliştiriliyor.
 
 **🚀Bu eğitim özellikle aşağıdaki katılımcılar için tasarlandı:**
 
@@ -44,7 +44,7 @@ Bu eğitim sonrasında: <br>
 ⏳ **Toplam Canlı Ders Süresi: 150 saat<br>**
 ⏳ **Toplam Kurs Süresi: 200 saat<br>**
 
-💻 Dersler canlı ve online olarak Zoom platformu üzerinden yapılmaktadır.<br>
+💻 Dersler canlı ve online olarak Zoom platformu üzerinden yapılacak.<br>
 ⏺️ Katılımcılar, ders sırasında eğitmene doğrudan soru sorabilir; ayrıca bu eğitim için oluşturuylan Telegram grubu üzerinden de iletişim kurabilirler.<br>
 ⏺️ Kaçırılan veya tekrar izlenmek istenen dersler, eğitim sistemimiz üzerinden izlenebilir.
 
