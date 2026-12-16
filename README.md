@@ -39,7 +39,7 @@ Bu eğitim sonrasında: <br>
 
 **🧩 Eğitime İlişkin Bilgiler**
 
-📅 Başlangıç Tarihi: **17 Ocak 2027 Pazartesi**<br>
+📅 Başlangıç Tarihi: **18 Ocak 2027 Pazartesi**<br>
 🕒 **Ders Günleri ve Saatleri: Pazartesi ve Çarşamba günleri, saat 19:30 – 23:00 (Haftada 7 saat)<br>**
 ⏳ **Toplam Canlı Ders Süresi: 150 saat<br>**
 ⏳ **Toplam Kurs Süresi: 200 saat<br>**
