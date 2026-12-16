@@ -1,7 +1,7 @@
 🤖 Yapay Zekâ Çağında Güçlü Bir Programlama Altyapısı
 
 Yapay zekâ kod yazmayı kolaylaştırıyor, ancak yazılım mühendisliği bilgisinin yerini almıyor.
-Yapay zekâdan ne ölçüde faydalanabileceğiniz, büyük ölçüde kendi teknik bilgi ve yetkinliğinize bağlıdır. Doğru soruları sorabilmek, üretilen kodu değerlendirebilmek, hataları fark edebilmek ve daha iyi çözümler geliştirebilmek sağlam bir programlama altyapısı gerektirir.
+Yapay zekâdan ne ölçüde faydalanabileceğiniz, büyük ölçüde kendi teknik bilgi ve yetkinliğinize bağlıdır. Doğru soruları sorabilmek, üretilen kodu değerlendirebilmek, hataları fark edebilmek ve daha iyi çözümler geliştirebilmek sağlam bir programlama altyapısı gerektiriyor.
 
 **Yapay zekâ çağında fark yaratacak geliştiriciler, yalnızca kod üretebilenler değil, üretilen kodun doğruluğunu, güvenliğini, performansını ve kalitesini değerlendirebilenler olacak.**
 Bu eğitim, tam da bu yetkinliği kazanmanız için güçlü bir teknik temel oluşturmayı hedefliyor.
