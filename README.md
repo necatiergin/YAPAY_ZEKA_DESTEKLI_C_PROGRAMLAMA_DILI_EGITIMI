@@ -64,3 +64,5 @@ Bu eğitim sonrasında: <br>
 
 🏢 Bu eğitim, **Plepa Eğitim Hizmetleri** tarafından düzenlenmektedir.<br>
 
+![tanıtım görseli](https://github.com/necatiergin/EKIM_2026_C_KURSU/blob/main/c_course_banner.png) 
+
