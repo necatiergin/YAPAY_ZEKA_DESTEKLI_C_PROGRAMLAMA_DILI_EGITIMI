@@ -60,5 +60,7 @@ Bu eğitim sonrasında: <br>
 💸 Peşin ödemede       : 30.000 TL<br>**
 💠 **Ücret 2 taksite bölünebilir.<br>**
 
+&#128279; [Kurs kayıt bağlantısı](https://us02web.zoom.us/meeting/register/choDB_OsTHyCCM4OjSMo-A)<br>
+
 🏢 Bu eğitim, **Plepa Eğitim Hizmetleri** tarafından düzenlenmektedir.<br>
 
